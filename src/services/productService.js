@@ -28,3 +28,34 @@ export const getProductsForHomepage = async () => {
         throw error;
     }
 };
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/* VIEW VW_PUBLIC_PRODUCT_DETAIL */
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/**
+  * Obtener información más detallada para mostrar de un producto específico
+  * @returns {Promise<Object>} Devuelve los detalles de un producto en específico
+ */
+export const getProductDetail = async (produtc_id) => {
+    try {
+        const { data, error } = await supabase
+        .from('vw_public_product_detail')
+        .select(`
+            product_id,
+            product_name,
+            product_short_desc,
+            product_long_desc,
+            product_price,
+            product_images
+        `)
+        .eq('product_id', produtc_id)
+        .single();
+
+        if (error) throw error;
+        return data;
+    } catch (error) {
+        console.error('Error fetching product detail:', error);
+        throw error;
+    }
+};

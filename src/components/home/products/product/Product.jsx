@@ -1,30 +1,15 @@
 import ProductCarousel from './carousel/ProductCarousel';
-
 import './Product.scss';
 import Loader from '../../../loader/Loader';
-import useProductData from '../../../hooks/useProductData';
-import SizeSelector from './SizeSelector';
+import useGetProductDetail from '../../../../hooks/useGetProductDetail';
+// import SizeSelector from './SizeSelector';
 import PriceAndStock from './PriceAndStock';
-import ColorSelector from './ColorSelector';
-import QuantitySelector from './QuantitySelector';
-import ErrorViewer from '../../error/ErrorViewer';
+// import ColorSelector from './ColorSelector';
+// import QuantitySelector from './QuantitySelector';
+import ErrorViewer from '../../../error/Error_404';
 
-const Product = ({ id_product }) => {
-    const {
-        product,
-        sizes,
-        selectedSize,
-        availableColors,
-        selectedColor,
-        images,
-        quantity,
-        loading,
-        error,
-        onSelectedSize,
-        onSelectedColor,
-        onChangeQuantity,
-        onAddToCart
-    } = useProductData(id_product);
+const Product = ({ product_id }) => {
+    const { product, loading, error } = useGetProductDetail(product_id);
     
     // ── Renders optionals ───────────────────────────────────────────────
     if (loading)    return <Loader />;
@@ -38,11 +23,11 @@ const Product = ({ id_product }) => {
                 {/* ── Left column: Carousel ── */}
                 <div className="col-12 col-md-6 px-lg-5">
                     <ProductCarousel 
-                        images={images}
-                        id_size={selectedSize?.id_size}
-                        id_color={selectedColor?.colors?.id_color}
+                        images={product.product_images}
+                        // id_size={selectedSize?.id_size}
+                        // id_color={selectedColor?.colors?.id_color}
                     />
-                    <p className='text-secondary mt-3'>*Si desea comprar una cantidad superior a la que figura or stock por favor contáctenos vía WhatsApp</p>
+                    {/* <p className='text-secondary mt-3'>*Si desea comprar una cantidad superior a la que figura or stock por favor contáctenos vía WhatsApp</p> */}
                 </div>
 
                 {/* ── Right column: Product info and selection buttons ── */}
@@ -51,29 +36,29 @@ const Product = ({ id_product }) => {
                     <p>{product.long_desc}</p>
 
                     {/* Price and Stock */}
-                    <PriceAndStock selectedColor={selectedColor} />
+                    <PriceAndStock productPrice={product.product_price}/*selectedColor={selectedColor}*/ />
 
                     {/* Size selector */}
-                    <SizeSelector
+                    {/* <SizeSelector
                         sizes={sizes}
                         selectedSize={selectedSize}
                         onSelectedSize={onSelectedSize}
-                    />
+                    /> */}
 
                     {/* Color selector */}
-                    <ColorSelector 
+                    {/* <ColorSelector 
                         availableColors={availableColors}
                         selectedColor={selectedColor}
                         onSelectedColor={onSelectedColor}
-                    />
+                    /> */}
 
                     {/* Quantity selector and Add to Cart button*/}
-                    <QuantitySelector
+                    {/* <QuantitySelector
                         selectedColor={selectedColor}
                         quantity={quantity}
                         onChangeQuantity={onChangeQuantity}
                         onAddToCart={onAddToCart}
-                    />
+                    /> */}
                 </div>
             </div>
         </div>

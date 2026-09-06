@@ -1,24 +1,24 @@
-const CAROUSEL_BTNS = [
-    {
-        desc: 'Anterior',
-        slide: 'prev'
-    },
-    {
-        desc: 'Siguiente',
-        slide: 'next'
-    }
-];
-
-const CarouselBtns = ({ id_size, id_color}) => {
+const CarouselBtns = ({ onPrev, onNext }) => {
     return (
         <>
-            {CAROUSEL_BTNS.map(({ desc, slide }) => (
-                <button key={desc} className={`carousel-control-${slide}`} data-bs-target={`#carousel-${id_size}-${id_color}`} data-bs-slide={slide} type="button">
-                    <span className={`carousel-control-${slide}-icon`}></span>
-                    <span className="visually-hidden">{desc}</span>
-                </button>
-            ))}
+            <button 
+                className="carousel-control-prev" 
+                type="button" 
+                onClick={onPrev}
+            >
+                <span className="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span className="visually-hidden">Anterior</span>
+            </button>
+            <button 
+                className="carousel-control-next" 
+                type="button" 
+                onClick={onNext}
+            >
+                <span className="carousel-control-next-icon" aria-hidden="true"></span>
+                <span className="visually-hidden">Siguiente</span>
+            </button>
         </>
     );
 };
+
 export default CarouselBtns;

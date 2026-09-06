@@ -4,7 +4,7 @@ import Features from "../../components/home/features/Features";
 import Products from "../../components/home/products/Products";
 import Payments from "../../components/home/conditions/Payments";
 import Shipping from "../../components/home/conditions/Shipping";
-// import Contact  from "../../components/home/contact/Contact";
+import Contact  from "../../components/home/contact/Contact";
 
 const Home = () => {
     return (
@@ -15,7 +15,7 @@ const Home = () => {
             <Products />
             <Payments />
             <Shipping />
-            {/* <Contact /> */}
+            <Contact />
         </>
     );
 };

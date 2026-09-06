@@ -6,11 +6,12 @@ import useGetProducts from "../../../hooks/useGetProducts.js";
 
 import './Products.scss';
 import Loader from '../../loader/Loader.jsx';
+import ErrorViewer from '../../error/ErrorViewer.jsx';
 
 const Products = () => {
     const { products, error, loading } = useGetProducts();
 
-    if (error)      return <div className="error">{error}</div>;
+    if (error)      return <ErrorViewer errorMessage={error} />;
     if (loading)    return <Loader />;
 
     return (

@@ -1,7 +1,7 @@
 import { useCallback, useMemo, useState } from 'react';
 import useMainData from './useMainData.js';
 
-import useAuth from './useAuth.js';
+// import useAuth from './useAuth.js';
 import useSubmitMail from './useSubmitMail.js';
 
 const _INITIAL_SUBMIT_STATUS_STATE = {
@@ -36,7 +36,7 @@ const _getFormData = (profile = null) => ({
 });
 
 const useContactForm = () => {
-    const { profile }       = useAuth();
+    // const { profile }       = useAuth();
     const { globalInfo }    = useMainData();
     const { sendMail }      = useSubmitMail();
 
@@ -64,11 +64,11 @@ const useContactForm = () => {
     const [ submitStatus , setSubmitStatus   ] = useState(_INITIAL_SUBMIT_STATUS_STATE);
 
     // Reset form fields to user data from profile (only for the first load)
-    const [hasLoadedProfile, setHasLoadedProfile] = useState(false);
-    if (profile && !hasLoadedProfile) {
-        setFormContent(prev => ({...prev, ..._getFormData(profile)}));
-        setHasLoadedProfile(true);
-    }
+    // const [hasLoadedProfile, setHasLoadedProfile] = useState(false);
+    // if (profile && !hasLoadedProfile) {
+    //     setFormContent(prev => ({...prev, ..._getFormData(profile)}));
+    //     setHasLoadedProfile(true);
+    // }
 
     // Message character counter
     const count = useMemo(() => formContent?.message.length || 0, [formContent.message]);
@@ -155,7 +155,7 @@ const useContactForm = () => {
                 message: _SUBMIT_STATUS_MESSAGES.success
             });
             // Reset form to initial state (without overwriting with profile if it has changed)
-            setFormContent(_getFormData(profile));
+            setFormContent(_getFormData(/*profile*/));
             setFieldErrors(_getFormData());
             setTimeout(() => setSubmitStatus(_INITIAL_SUBMIT_STATUS_STATE), 5000);
         } else {
@@ -166,7 +166,7 @@ const useContactForm = () => {
         }
 
         setIsSubmitting(false);
-    }, [formContent, sendMail, fieldErrors, _validateAllFields, profile]);
+    }, [formContent, sendMail, fieldErrors, _validateAllFields/*, profile*/]);
 
     return {
         ARR_INFO_CARD_CONTENT,

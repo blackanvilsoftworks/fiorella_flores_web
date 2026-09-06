@@ -1,6 +1,6 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect/*, useCallback*/ } from 'react';
 import {
-    getProductsForHomepage
+    getProductDetail
 } from '../services/productService';
 
 import useMainData from './useMainData';
@@ -11,10 +11,10 @@ const useGetProductDetail = (product_id) => {
     // const { addToCart }         = useCart();
 
     // ── Datos cargados desde la BD ──────────────────────────────────────────
-    const [product          , setProduct]           = useState(null);
+    const [product, setProduct] = useState(null);
     // const [sizes            , setSizes]             = useState([]);
     // const [availableColors  , setAvailableColors]   = useState([]);
-    const [images           , setImages]            = useState([]);
+    // const [images           , setImages]            = useState([]);
 
     // ── Selección activa ────────────────────────────────────────────────────
     // const [selectedSize , setSelectedSize]  = useState(null);
@@ -33,7 +33,7 @@ const useGetProductDetail = (product_id) => {
             setLoading(true);
             setError(null);
             try {
-                setProduct(await getProductsForHomepage());
+                setProduct(await getProductDetail(product_id));
                 // const [productData, sizesData] = await Promise.all([
                 //     getProductDetail(product_id),
                 //     getSizesByProduct(product_id)
@@ -118,18 +118,18 @@ const useGetProductDetail = (product_id) => {
 
     return {
         product,
-        sizes,
-        selectedSize,
-        availableColors,
-        selectedColor,
-        images,
-        quantity,
+        // sizes,
+        // selectedSize,
+        // availableColors,
+        // selectedColor,
+        // images,
+        // quantity,
         loading,
         error,
-        onSelectedSize,
-        onSelectedColor,
-        onChangeQuantity,
-        onAddToCart
+        // onSelectedSize,
+        // onSelectedColor,
+        // onChangeQuantity,
+        // onAddToCart
     };
 };
 

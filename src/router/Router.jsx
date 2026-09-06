@@ -4,7 +4,7 @@ import Layout           from '../components/layout/Layout.jsx';
 
 import Home             from '../pages/home/Home.jsx';
 
-// import ProductDetails   from '../pages/home/product_details/ProductDetails.jsx';
+import ProductDetails   from '../pages/home/product_details/ProductDetails.jsx';
 
 import Error404         from '../pages/errors/Error404.jsx';
 
@@ -22,10 +22,10 @@ const router = createBrowserRouter([
                 index: true,
                 element: <Home />
             },
-            // {
-            //     path: "detalle_producto/:id_product",
-            //     element: <ProductDetails />
-            // },
+            {
+                path: "detalle_producto/:product_id",
+                element: <ProductDetails />
+            },
             // {
             //     path: "carrito",
             //     element: <Cart />

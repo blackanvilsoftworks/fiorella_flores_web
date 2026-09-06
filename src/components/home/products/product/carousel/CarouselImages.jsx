@@ -1,12 +1,13 @@
-const CarouselImages = ({ images }) => {
-    return images.map(({ id_image, produc_name, image_url }, idx) => (
-        <div key={id_image} className={`carousel-item${idx === 0 ? ' active' : ''}`}>
+const CarouselImages = ({ images, activeIndex }) => {
+    return images.map(({ image_id, image_url }, idx) => (
+        <div key={image_id} className={`carousel-item${idx === activeIndex ? ' active' : ''}`}>
             <img 
                 className="d-block w-100 rounded"
-                alt={produc_name}
                 src={image_url}
+                alt="Imagen del producto"
             />
         </div>
     ));
 };
+
 export default CarouselImages;
