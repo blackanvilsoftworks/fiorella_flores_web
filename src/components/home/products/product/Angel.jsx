@@ -39,7 +39,7 @@ const Angel = ({ product_id }) => {
     const descs         = product.product_long_desc || [];
 
     return (
-        <div className="container-fluid p-0 overflow-hidden">
+        <div className="container-fluid py-3 py-sm-4 py-md-5 overflow-hidden">
             
             {/* ── 1ra parte: Imagen 0 (Fila completa) ── */}
             <div className="row">
@@ -55,18 +55,21 @@ const Angel = ({ product_id }) => {
             </div>
 
             {/* ── 2da parte: Mitad Izquierda Imagen 1 / Mitad Derecha Texto ── */}
-            <div className="row align-items-center vh-100 bg-light">
-                <div className="col-12 col-md-6 p-0 h-100">
+            <div className="row align-items-center bg-light g-0 p-5">
+                <div className="col-12 col-md-6 p-0">
                     {images[1] && (
                         <img 
                             src={images[1].image_url} 
                             alt={`${productName} vista 2`} 
-                            className="w-100 h-100" 
-                            style={{ objectFit: 'cover' }} 
+                            className="w-100 d-block" 
+                            style={{ 
+                                height: 'auto',
+                                display: 'block' 
+                            }} 
                         />
                     )}
                 </div>
-                <div className="col-12 col-md-6 text-center d-flex flex-column justify-content-center h-100 px-5">
+                <div className="col-12 col-md-6 text-center d-flex flex-column justify-content-center px-4 px-lg-5 py-5">
                     <h2 className="display-4 font-serif">Corset {productName}</h2>
                     <h3 className="fs-4 text-muted mt-3">{globalInfo.firma}</h3>
                 </div>
@@ -86,16 +89,20 @@ const Angel = ({ product_id }) => {
                 </div>
                 {/* Overlay de texto a la derecha */}
                 <div 
-                    className="position-absolute top-0 end-0 w-50 h-100 d-flex flex-column justify-content-center px-5" 
-                    style={{ backgroundColor: 'rgba(255, 255, 255, 0.75)' }}
+                    className="position-absolute top-50 translate-middle-y d-flex flex-column justify-content-center pe-3 pe-md-3"
+                    style={{ 
+                        left: '63%',          // Arranca a la derecha del brazo/pelo, sobre el marco
+                        width: '35%',         // Ocupa el ancho restante hasta el borde derecho
+                        maxWidth: '700px'     // Controla el ancho del bloque de lectura
+                    }}
                 >
                     <h2 className="fs-1 font-serif mb-4">Corset {productName}</h2>
                     {descs[0] && <p className="fs-5 lh-lg">{descs[0].content}</p>}
                 </div>
             </div>
 
-            {/* ── 4ta parte: Mitad Izq Img 3 / Mitad Der Img 4 / Texto al medio ── */}
-            <div className="row position-relative vh-100">
+            {/* ── 4ta parte: Mitad Izq Img 3 / Mitad Der Img 4 / Texto al medio ──
+            <div className="row position-relative vh-100 py-1">
                 <div className="col-6 p-0 h-100">
                     {images[3] && (
                         <img 
@@ -116,29 +123,64 @@ const Angel = ({ product_id }) => {
                         />
                     )}
                 </div>
-                {/* Overlay de texto en el centro exacto */}
                 <div 
                     className="position-absolute top-50 start-50 translate-middle text-center p-5 rounded" 
-                    style={{ backgroundColor: 'rgba(255, 255, 255, 0.85)', width: '90%', maxWidth: '600px' }}
+                    style={{ width: '90%', maxWidth: '600px' }}
                 >
                     <h2 className="fs-2 font-serif mb-3">Corset {productName}</h2>
                     {descs[1] && <p className="fs-5">{descs[1].content}</p>}
+                </div>
+            </div> */}
+            {/* ── 4ta parte: Mitad Izq Img 3 / Mitad Der Img 4 / Texto al medio ── */}
+            <div className="row position-relative g-0 pt-1">
+                <div className="col-6 p-0">
+                    {images[3] && (
+                        <img 
+                            src={images[3].image_url} 
+                            alt={`${productName} vista 4`} 
+                            className="w-100 d-block" 
+                            style={{ height: 'auto' }} 
+                        />
+                    )}
+                </div>
+                <div className="col-6 p-0">
+                    {images[4] && (
+                        <img 
+                            src={images[4].image_url} 
+                            alt={`${productName} vista 5`} 
+                            className="w-100 d-block" 
+                            style={{ height: 'auto' }} 
+                        />
+                    )}
+                </div>
+
+                {/* Overlay de texto en el centro exacto */}
+                <div 
+                    className="position-absolute top-50 start-50 translate-middle text-start px-3 px-md-4" 
+                    style={{ width: '40%', maxWidth: '420px' }}
+                >
+                    <h2 className="fs-2 font-serif mb-3">Corset {productName}</h2>
+                    {descs[1] && (
+                        <p className="fs-6 lh-base text-secondary-emphasis">
+                            {descs[1].content}
+                        </p>
+                    )}
                 </div>
             </div>
 
             {/* ── 5ta parte: Grilla de 6 imágenes (2 filas de 3 columnas) ── */}
             <div className="row">
                 {[5, 6, 7, 8, 9, 10].map((index) => (
-                    <div className="col-12 col-md-4 p-0" key={index}>
+                    <div className="col-12 col-md-4 p-5" key={index}>
                         {images[index] ? (
                             <img 
                                 src={images[index].image_url} 
                                 alt={`${productName} detalle ${index}`} 
                                 className="w-100" 
-                                style={{ objectFit: 'cover', aspectRatio: '1/1' }} // Fija las imágenes cuadradas
+                                style={{ objectFit: 'cover', aspectRatio: '2/3' }}
                             />
                         ) : (
-                            <div className="w-100 bg-secondary" style={{ aspectRatio: '1/1' }}></div>
+                            <div className="w-100 bg-secondary" style={{ aspectRatio: '3/4' }}></div>
                         )}
                     </div>
                 ))}
