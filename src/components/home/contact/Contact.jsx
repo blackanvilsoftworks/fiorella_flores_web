@@ -18,7 +18,7 @@ const Contact = () => {
 
     return (
         <div id="contact_form_container" className="contact_form_container container pt-5 rounded-3">
-            <h2 className="text-center mb-4">
+            <h2 id='contacto' className="text-center mb-4">
                 {createTitle('Contáctanos', 'bi bi-mailbox-flag')}
             </h2>
             

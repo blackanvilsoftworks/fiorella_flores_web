@@ -11,3 +11,10 @@ body {
   padding: 0;
 }
 
+[id='productos'],
+[id='pagos'],
+[id='envios'],
+[id='contacto'] {
+  scroll-margin-top: 75px;
+}
+

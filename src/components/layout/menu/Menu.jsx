@@ -7,7 +7,7 @@ import { useRef }   from 'react';
 import MenuNavLink  from '../menu/MenuNavLink.jsx';
 
 const LINKS = [
-    { name: 'Inicio'    , path: '/'             },
+    { name: 'Inicio'    , path: '/#inicio'      },
     { name: 'Productos' , path: '/#productos'   },
     { name: 'Pagos'     , path: '/#pagos'       },
     { name: 'Envíos'    , path: '/#envios'      },
@@ -32,10 +32,10 @@ const Menu = () => {
     return (
         <nav id="navbar_container" className="navbar navbar-expand-md navbar-light m-0 p-0 fixed-top shadow">
             <div className="container-fluid">
-                <Link className="navbar-brand" to="/">
+                <a className="navbar-brand" href="/#inicio">
                     <img className="d-inline-block align-text-top me-2" src="/navbar-logo.png" alt={`${globalInfo.name} Logo`} height="40" />
                     <span className="ms-2 navbar-title">{globalInfo.name.toUpperCase()}</span>
-                </Link>
+                </a>
                 <button ref={menuBtn} className="navbar-toggler border-0 collapsed" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" type="button">
                     <span className="navbar-toggler-icon"></span>
                 </button>
@@ -51,7 +51,7 @@ const Menu = () => {
                                 />
                             )) 
                         }
-                        <MenuNavLink 
+                        {/* <MenuNavLink 
                             name='Mis Pedidos' 
                             path='/mis_pedidos' 
                             collapseMenu={collapseMenu}
@@ -63,7 +63,7 @@ const Menu = () => {
                             icon={<i className="bi bi-cart3 fs-5"></i>} 
                             className='nav-link position-relative'
                         />
-                        {/* <MenuNavLink 
+                        <MenuNavLink 
                             name={<span className="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">{cartItems.length}</span>}
                             path='/carrito' 
                             collapseMenu={collapseMenu} 

@@ -44,7 +44,6 @@ export const getProductDetail = async (produtc_id) => {
         .select(`
             product_id,
             product_name,
-            product_short_desc,
             product_long_desc,
             product_price,
             product_images

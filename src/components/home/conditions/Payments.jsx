@@ -4,7 +4,7 @@ import './Payments.scss';
 const Payments = () => {
     return (
         <div id='pay_methods_container' className='pay_methods_container container text-center'>
-            <h2 className="mb-4">
+            <h2 id='pagos' className="mb-4">
                 { createTitle('Métodos de Pago', 'bi bi-cash-coin') }
             </h2>
             <p>Aceptamos los siguientes métodos de pago:</p>

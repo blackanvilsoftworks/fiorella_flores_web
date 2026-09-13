@@ -7,6 +7,8 @@ import './ProductCard.scss';
 const ProductCard = ({ product, idx }) => {
     const { product_id, product_name, product_short_desc, main_image_url } = product;
     const { PLACEHOLDER_IMG } = useMainData();
+    const productSlug = encodeURIComponent(product_name.trim().toLowerCase());
+    
     return (
         <div key={product_id} className="col-12 col-md-6 col-lg-4">
             <div className="card product-card">
@@ -20,7 +22,7 @@ const ProductCard = ({ product, idx }) => {
                 <div className="card-body">
                     <div className="card-title">{capitalize(product_name)}</div>
                     <p className="card-text">{product_short_desc}</p>
-                    <Link key={idx} to={`/detalle_producto/${product_id}`}>Ver detalles</Link>
+                    <Link key={idx} to={`/detalle_producto/${productSlug}/${product_id}`}>Ver detalles</Link>
                 </div>
             </div>
         </div>

@@ -4,7 +4,8 @@ const MainDataContext = createContext();
 
 const MainDataProvider = ({ children }) => {
     const globalInfo = {
-        name        : "Diseños Fiorella",
+        firma       : 'Fiorella Flores',
+        name        : "Fiorella Designs",
         phoneNumber : '+54 9 11-3188-3555',
         email       : 'fiorellamilagros3@gmail.com',
         web         : 'http://localhost:5173/'
