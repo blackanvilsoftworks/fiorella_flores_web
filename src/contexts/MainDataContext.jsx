@@ -1,20 +1,19 @@
 import { createContext } from "react";
+import { BRAND } from "../constants/brand";
 
 const MainDataContext = createContext();
 
 const MainDataProvider = ({ children }) => {
     const globalInfo = {
-        firma       : 'Fiorella Flores',
-        name        : "Fiorella Designs",
-        phoneNumber : '+54 9 11-3188-3555',
-        email       : 'fiorellamilagros3@gmail.com',
-        web         : 'http://localhost:5173/'
+        firma       : BRAND.designerName,
+        name        : BRAND.brandName,
+        phoneNumber : BRAND.whatsappNumber,
+        email       : BRAND.contactEmail
     };
     
-    const IMAGES_BUCKET_PATH = 'https://pub-dc0c59634b5c4e7b898bc97b70ad2a79.r2.dev';
-    const _IMAGES_PATH = '/assets/images/';
+    const IMAGES_BUCKET_PATH = BRAND.r2PublicUrl;
     const PLACEHOLDER_IMG = '/assets/images/placeholder.png';
-    const LOGO = '/assets/images/logo.jpg';
+    const LOGO = '/navbar-logo.png';
 
     const value = {
         globalInfo,

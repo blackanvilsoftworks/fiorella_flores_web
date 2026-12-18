@@ -1,0 +1,84 @@
+.measurements-page {
+    min-height: 70vh;
+    padding: 3rem 1rem 5rem;
+    background: var(--color-background);
+}
+
+.measurements-page__inner {
+    width: min(100%, 70rem);
+    margin: 0 auto;
+
+    h1 {
+        margin: 0 0 0.75rem;
+        font-family: var(--font-heading);
+        font-size: clamp(2.6rem, 10vw, 4.5rem);
+        line-height: 0.98;
+    }
+}
+
+.measurements-page__intro {
+    max-width: 35rem;
+    margin: 0 0 2rem;
+    color: var(--color-text-secondary);
+    line-height: 1.65;
+}
+
+.measurements-page__grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.measurement-placeholder {
+    padding: 1.25rem;
+    border: 1px solid var(--color-subtle);
+    border-radius: 1rem;
+    background: var(--color-surface-secondary);
+
+    > span {
+        color: var(--color-accent-interactive);
+        font-size: 0.75rem;
+        font-weight: 700;
+    }
+
+    h2 {
+        margin: 0.4rem 0 1rem;
+        font-family: var(--font-heading);
+        font-size: 1.8rem;
+    }
+
+    p {
+        margin: 0.8rem 0 0;
+        color: var(--color-text-secondary);
+        font-size: 0.85rem;
+    }
+}
+
+.measurement-placeholder__image {
+    min-height: 12rem;
+    border: 1px dashed var(--color-accent-interactive);
+    border-radius: 0.75rem;
+    background: rgb(250 247 242 / 70%);
+}
+
+.editorial-eyebrow {
+    margin: 0 0 0.5rem;
+    color: var(--color-accent-interactive);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+@media (min-width: 760px) {
+    .measurements-page {
+        padding: 5rem 2rem 6rem;
+    }
+
+    .measurements-page__grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .measurement-placeholder__image {
+        min-height: 17rem;
+    }
+}

@@ -1,22 +1,21 @@
-// import './Features.scss';
 import FeatureBox from './FeatureBox';
 import { createTitle } from '../../../utils/createTitle.jsx';
 
 const ARR_FEATURES = [
     {
         icon        : 'bi bi-star-fill',
-        title       : 'Calidad Premium',
-        description : 'Utilizamos materiales de primera calidad para garantizar la durabilidad y comodidad de nuestro calzado.'
+        title       : 'Diseño de autor',
+        description : 'Piezas de indumentaria creadas con una identidad propia.'
     },
     {
         icon        : 'bi bi-tree-fill',
-        title       : 'Materiales Sustentables',
-        description : 'Nos preocupamos por el medio ambiente utilizando materiales ecológicos y procesos sostenibles.'
+        title       : 'Detalles únicos',
+        description : 'Cada diseño reúne siluetas, texturas y detalles cuidadosamente seleccionados.'
     },
     {
         icon        : 'bi bi-heart-fill',
-        title       : 'Hecho con Amor',
-        description : 'Cada par de zapatos es fabricado con dedicación y atención a los detalles.'
+        title       : 'Hecho con intención',
+        description : 'Cada pieza expresa una mirada personal sobre la indumentaria.'
     }
 ];
 

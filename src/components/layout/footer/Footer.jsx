@@ -18,7 +18,7 @@ const Footer = () => {
                                 <hr />
                                 
                                 {/* Información de la empresa */}
-                                <CompanyInfo name={globalInfo.name}/>
+                                <CompanyInfo name={globalInfo.name} designerName={globalInfo.firma} />
                             </>
                         )}
                     </div>

@@ -1,0 +1,65 @@
+.garment-care-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1200;
+    display: grid;
+    place-items: center;
+    padding: 1rem;
+    background: rgb(43 36 37 / 55%);
+}
+
+.garment-care-modal {
+    position: relative;
+    width: min(100%, 34rem);
+    padding: 2rem 1.25rem 1.5rem;
+    border: 1px solid var(--color-subtle);
+    border-radius: 1.25rem;
+    background: var(--color-background);
+    box-shadow: 0 1.5rem 4rem rgb(43 36 37 / 20%);
+
+    h2 {
+        margin: 0 2rem 1.25rem 0;
+        color: var(--color-text-primary);
+        font-family: var(--font-heading);
+        font-size: clamp(1.75rem, 7vw, 2.5rem);
+        line-height: 1.1;
+    }
+
+    ul {
+        display: grid;
+        gap: 0.8rem;
+        margin: 0;
+        padding-left: 1.2rem;
+        color: var(--color-text-secondary);
+        line-height: 1.65;
+    }
+}
+
+.garment-care-modal__close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    display: grid;
+    width: 2.5rem;
+    height: 2.5rem;
+    place-items: center;
+    border: 1px solid var(--color-subtle);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--color-text-primary);
+}
+
+.editorial-eyebrow {
+    margin-bottom: 0.5rem;
+    color: var(--color-accent-interactive);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+@media (min-width: 768px) {
+    .garment-care-modal {
+        padding: 2.75rem 2.5rem 2rem;
+    }
+}

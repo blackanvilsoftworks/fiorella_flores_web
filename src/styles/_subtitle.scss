@@ -2,7 +2,7 @@
 
 /* SUBTITLE */
 .subtitle{
-  font-family: $global-font;
+  font-family: var(--font-heading);
 
   &:after {
     content     : '';

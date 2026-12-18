@@ -1,75 +1,72 @@
-# React + TypeScript + Vite
+# Fiorella Designs
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+`fiorella_flores_web` es el sitio editorial mobile-first de Fiorella Designs. Es una web estática, sin backend ni base de datos; se despliega en Vercel y sirve sus imágenes públicas desde Cloudflare R2.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19 y React Router.
+- TypeScript en migración progresiva; el código nuevo se escribe con tipado estricto.
+- Vite para desarrollo y build.
+- Sass/SCSS para estilos.
+- Bootstrap, Bootstrap Icons, Cormorant Garamond y Manrope instalados localmente desde npm; no se cargan desde CDN.
+- Yarn como gestor de paquetes.
 
-## React Compiler
+## Estructura
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```text
+src/
+├── components/
+│   ├── common/                 # WhatsApp y modal de cuidados
+│   ├── conditions/             # Cómo encargar
+│   ├── contact/                # Formulario de contacto
+│   ├── home/                   # Secciones de la landing y catálogo actual
+│   │   ├── about_us/
+│   │   ├── features/
+│   │   ├── hero/
+│   │   └── products/           # Tarjetas del catálogo
+│   │       └── product/        # Detalle heredado Angel.jsx
+│   └── layout/                 # Layout, navegación y footer
+│       ├── footer/
+│       └── menu/
+├── constants/                  # Marca y catálogo
+├── contexts/                   # Contexto de datos compartidos
+├── hooks/                      # Hooks compartidos
+├── pages/
+│   ├── errors/                 # Página 404
+│   ├── home/                   # Home y detalle de producto
+│   │   └── product_details/
+│   └── legal/                  # Términos y guía de medidas
+├── router/                     # Configuración de rutas
+├── styles/                     # Variables y estilos SCSS globales
+├── types/                      # Tipos compartidos
+└── utils/                      # Utilidades
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Agregar un producto
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+El catálogo está centralizado en `src/constants/products.ts`; el componente visual de cada producto debe mantener su estética y SCSS propios, sin depender de una grilla rígida compartida.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. Crear el componente del producto en `src/components/products/<slug>/` (por ejemplo, `<Nombre>.tsx`) y su hoja modular `<Nombre>.scss`. Esta es la ubicación para nuevos productos; `Angel.jsx` todavía permanece en `src/components/home/products/product/` durante la migración.
+2. Agregar la clave del detalle a `ProductDetailKey` en `src/types/product.ts` y registrar el componente en el mapa `productPages` de `src/pages/home/product_details/ProductDetails.tsx`.
+3. Añadir una entrada a `PRODUCTS` en `src/constants/products.ts`, con un `slug` único, nombre, descripción, URL de imagen y clave `detailComponent`. Construir las URL de R2 usando `BRAND.r2PublicUrl` desde `src/constants/brand.ts`.
+4. Usar variables de tema locales/CSS custom properties para que la paleta del producto no se filtre a otras páginas.
 
+La ruta `/producto/:slug` resuelve el detalle a partir del `slug` y muestra la página 404 si no está registrado.
+
+## Variables de entorno
+
+Configurar `VITE_R2_PUBLIC_URL` para apuntar al dominio público del bucket R2. La plantilla está en `.env.example`:
+
+```env
+VITE_R2_PUBLIC_URL=
+```
+
+Vite expone esta variable al código cliente; no guardar secretos en variables `VITE_*`. Si no se define, `src/constants/brand.ts` usa la URL pública de fallback configurada allí.
+
+## Comandos
+
+```bash
+yarn dev       # Servidor local de desarrollo
+yarn build     # Verificación TypeScript y build de producción
+yarn lint      # ESLint
 ```

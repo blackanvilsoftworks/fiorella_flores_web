@@ -1,4 +1,5 @@
 import { useMemo, useCallback } from 'react';
+import { BRAND } from '../constants/brand';
 
 const _MSG_BTN_FAILED = 'Se detectó un problema con este botón y actualmente no está funcionando. Estamos trabajando para resolverlo. Le pedimos disculpas por las molestias ocasionadas.';
 
@@ -9,7 +10,7 @@ const useSocialMedia = (globalInfo) => {
             name    : 'instagram',
             icon    : 'bi bi-instagram',
             color   : 'primary',
-            url     : 'https://www.instagram.com/ffiiorella?igsi=ZmI4d29uZmxqMWsw'
+            url     : BRAND.instagramUrl
         },
         {
             name    : 'whatsapp',

@@ -1,9 +1,9 @@
-const CompanyInfo = ({ name }) => {
+const CompanyInfo = ({ name, designerName }) => {
     return (
         <div className="row">
             <div className="col-12">
                 <h5>{name}</h5>
-                <p>Distribuidores de calzado infantil y calzado para adultos. Comodidad y estilo para toda la familia.</p>
+                <p>Diseño de indumentaria de autor por {designerName}.</p>
             </div>
         </div>
     );

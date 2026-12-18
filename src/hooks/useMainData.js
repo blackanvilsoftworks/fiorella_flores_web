@@ -4,7 +4,7 @@ import { MainDataContext } from '../contexts/MainDataContext.jsx';
 const useMainData = () => {
     const context = useContext(MainDataContext);
 
-    if (!context) throw new Error('useMainData must be used within an AuthProvider');
+    if (!context) throw new Error('useMainData must be used within a MainDataProvider');
 
     return context;
 };

@@ -1,0 +1,119 @@
+.whatsapp-widget {
+    position: fixed;
+    right: 1rem;
+    bottom: calc(var(--mobile-bottom-nav-height, 4.75rem) + env(safe-area-inset-bottom) + 1rem);
+    z-index: 1100;
+    display: grid;
+    justify-items: end;
+    gap: 0.75rem;
+}
+
+.whatsapp-widget__trigger {
+    display: grid;
+    width: 3.5rem;
+    height: 3.5rem;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: var(--color-accent-interactive);
+    box-shadow: 0 0.5rem 1.5rem rgb(43 36 37 / 20%);
+    color: var(--color-background);
+    font-size: 1.35rem;
+}
+
+.whatsapp-widget__panel {
+    width: min(calc(100vw - 2rem), 23rem);
+    max-height: min(65vh, 34rem);
+    overflow-y: auto;
+    border: 1px solid var(--color-subtle);
+    border-radius: 1.25rem;
+    background: var(--color-background);
+    box-shadow: 0 1rem 3rem rgb(43 36 37 / 18%);
+}
+
+.whatsapp-widget__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem;
+    background: var(--color-surface-secondary);
+
+    h2 {
+        margin: 0;
+        font-family: var(--font-heading);
+        font-size: 1.6rem;
+        line-height: 1.1;
+    }
+}
+
+.whatsapp-widget__close {
+    display: grid;
+    width: 2.25rem;
+    height: 2.25rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 1px solid var(--color-subtle);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--color-text-primary);
+}
+
+.whatsapp-widget__questions {
+    padding: 0 1.1rem;
+}
+
+.whatsapp-widget__item + .whatsapp-widget__item {
+    border-top: 1px solid var(--color-subtle);
+}
+
+.whatsapp-widget__question {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 0;
+    border: 0;
+    background: transparent;
+    color: var(--color-text-primary);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+.whatsapp-widget__answer {
+    padding: 0 0 1rem;
+    color: var(--color-text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.55;
+
+    p {
+        margin: 0 0 0.75rem;
+    }
+
+    a {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        color: var(--color-accent-interactive);
+        font-weight: 700;
+        text-decoration: none;
+    }
+}
+
+.editorial-eyebrow {
+    margin: 0 0 0.35rem;
+    color: var(--color-accent-interactive);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+@media (min-width: 992px) {
+    .whatsapp-widget {
+        right: 1.5rem;
+        bottom: 1.5rem;
+    }
+}

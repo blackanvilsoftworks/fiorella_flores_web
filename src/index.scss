@@ -4,17 +4,42 @@
 @use './styles/title';
 @use './styles/subtitle';
 
+:root {
+  --color-background: #FAF7F2;
+  --color-surface-secondary: #F3EAE6;
+  --color-accent-primary: #D6A5A5;
+  --color-accent-primary-rgb: 214, 165, 165;
+  --color-accent-interactive: #B57E84;
+  --color-accent-interactive-rgb: 181, 126, 132;
+  --color-text-primary: #2B2425;
+  --color-text-secondary: #6D6163;
+  --color-subtle: #DFD3CB;
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Manrope', sans-serif;
+}
+
 body {
-  font-family : $global-font;
-  // margin-top  : 57px;
-  margin: 0; // Importante: resetear márgenes
+  font-family: $global-font;
+  color: var(--color-text-primary);
+  background-color: var(--color-background);
+  margin: 0;
   padding: 0;
 }
 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+[id='inicio'],
+[id='sobre-fiorella'],
 [id='productos'],
-[id='pagos'],
-[id='envios'],
+[id='como-encargar'],
 [id='contacto'] {
-  scroll-margin-top: 75px;
+  scroll-margin-top: 5rem;
 }
 
