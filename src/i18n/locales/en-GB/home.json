@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "eyebrow": "{{brandName}} · Handcrafted fashion",
+    "title": "Garments made to tell your story.",
+    "description": "Handcrafted clothing, thoughtfully made with attention to detail and a distinctive point of view.",
+    "cta": "Explore designs"
+  },
+  "features": {
+    "title": "Why choose us?",
+    "items": [
+      {
+        "title": "Handcrafted design",
+        "description": "Clothing pieces created with a distinctive identity."
+      },
+      {
+        "title": "Thoughtful details",
+        "description": "Every design brings together carefully selected silhouettes, textures and details."
+      },
+      {
+        "title": "Made with intention",
+        "description": "Each piece expresses a personal perspective on clothing."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "About Fiorella",
+    "title": "Design with a point of view",
+    "paragraph1": "Fiorella studies Clothing Design at the University of Buenos Aires (UBA) and works as a freelance designer.",
+    "paragraph2": "Her practice focuses on carefully crafted, high-quality garments shaped by an individual design vision."
+  },
+  "products": {
+    "eyebrow": "Handcrafted pieces",
+    "title": "Designs",
+    "description": "Explore the available pieces and find the making option that best suits your idea.",
+    "empty": "There are no designs available at the moment.",
+    "viewDetails": "View design",
+    "viewDetailsAria": "View {{name}} design"
+  },
+  "order": {
+    "eyebrow": "The process",
+    "title": "How to order",
+    "intro": "Choose the option that best suits your idea. Lead times start from the first transfer or payment.",
+    "paymentPlan": "Payment plan",
+    "modalities": {
+      "standard": {
+        "title": "Standard size with fit adjustments",
+        "timing": "Approximately 15 days",
+        "description": "Choose size S, M or L and share your measurements so the fit can be adjusted.",
+        "details": "Bust measurement · Waist measurement · Breast radius",
+        "payment": "50% to begin and 50% on delivery."
+      },
+      "madeToMeasure": {
+        "title": "Made to measure",
+        "timing": "Approximately 21 days",
+        "description": "Includes in-person measurements and a fitting. For remote orders, we arrange a guided video call for measurements and another progress call.",
+        "details": "",
+        "payment": "50% to begin, 30% at the first fitting (or remote progress call) and 20% on delivery."
+      },
+      "customDesign": {
+        "title": "Bespoke made-to-measure design",
+        "timing": "Approximately 40 days",
+        "description": "We begin with a complimentary video call to discuss references and a mood board. A second call lets you approve the design before garment making begins.",
+        "details": "A fixed, non-refundable initial design fee of USD {{designFeeUsd}} is required to begin.",
+        "payment": "Once the garment is approved, its price is set and the made-to-measure plan applies: 50% to begin, 30% at the first fitting or remote progress call, and 20% on delivery."
+      }
+    },
+    "payments": {
+      "eyebrow": "Payments",
+      "title": "Clear amounts at every stage",
+      "usd": "Prices are shown in USD.",
+      "exchangeRate": "If paying in ARS, the official selling exchange rate on the date of each payment applies; the amount in pesos is not fixed in advance.",
+      "methods": "You can pay in cash in Greater Buenos Aires, by bank transfer or via Mercado Pago."
+    },
+    "shipping": {
+      "eyebrow": "Delivery",
+      "title": "We will arrange delivery",
+      "local": "Delivery within Greater Buenos Aires, including CABA, costs USD {{shippingUsd}}.",
+      "other": "For areas outside Greater Buenos Aires, we can arrange delivery via WhatsApp."
+    },
+    "care": "Garment care",
+    "terms": "Terms and Conditions"
+  },
+  "contact": {
+    "eyebrow": "Get in touch",
+    "title": "Tell me about your idea",
+    "intro": "Message me on WhatsApp and we can talk about your project.",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "reason": "Enquiry / Making option",
+    "choose": "Choose an option",
+    "standard": "Standard size with fit adjustments",
+    "madeToMeasure": "Made to measure",
+    "customDesign": "Bespoke made-to-measure design",
+    "general": "General enquiry",
+    "message": "Message",
+    "messagePlaceholder": "Briefly describe your idea.",
+    "submit": "Continue via WhatsApp",
+    "emailIntro": "You can also email me"
+  }
+}

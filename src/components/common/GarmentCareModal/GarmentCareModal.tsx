@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
 import './GarmentCareModal.scss';
 
 interface GarmentCareModalProps {
@@ -7,6 +8,8 @@ interface GarmentCareModalProps {
 }
 
 const GarmentCareModal = ({ isOpen, onClose }: GarmentCareModalProps) => {
+    const { t } = useTranslation();
+
     useEffect(() => {
         if (!isOpen) return;
 
@@ -37,17 +40,18 @@ const GarmentCareModal = ({ isOpen, onClose }: GarmentCareModalProps) => {
                     className="garment-care-modal__close"
                     type="button"
                     onClick={onClose}
-                    aria-label="Cerrar cuidados de prendas"
+                    aria-label={t('care.close')}
                 >
                     <i className="bi bi-x-lg" aria-hidden="true" />
                 </button>
-                <p className="editorial-eyebrow">Cuidados</p>
-                <h2 id="garment-care-title">Cómo cuidar tu corset</h2>
+                <p className="editorial-eyebrow">{t('care.eyebrow')}</p>
+                <h2 id="garment-care-title">{t('care.title')}</h2>
+                <p>{t('care.intro')}</p>
                 <ul>
-                    <li>Lavar a mano con agua fría y jabón neutro.</li>
-                    <li>No retorcer la prenda para quitar el exceso de agua.</li>
-                    <li>Secar en posición horizontal y a la sombra.</li>
-                    <li>Guardar plano o colgado, sin deformar las ballenas.</li>
+                    <li>{t('care.steps.0')}</li>
+                    <li>{t('care.steps.1')}</li>
+                    <li>{t('care.steps.2')}</li>
+                    <li>{t('care.steps.3')}</li>
                 </ul>
             </section>
         </div>

@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "eyebrow": "{{brandName}} · Création artisanale",
+    "title": "Des vêtements pour raconter votre histoire.",
+    "description": "Des vêtements confectionnés à la main, avec une attention particulière aux détails et une vision personnelle.",
+    "cta": "Découvrir les créations"
+  },
+  "features": {
+    "title": "Pourquoi nous choisir ?",
+    "items": [
+      {
+        "title": "Création artisanale",
+        "description": "Des vêtements créés avec une identité propre."
+      },
+      {
+        "title": "Des détails soignés",
+        "description": "Chaque création associe des silhouettes, des textures et des détails soigneusement sélectionnés."
+      },
+      {
+        "title": "Une création pensée avec soin",
+        "description": "Chaque pièce exprime une vision personnelle de la mode."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "À propos de Fiorella",
+    "title": "Une création avec une vision personnelle",
+    "paragraph1": "Fiorella étudie le design de mode à l’Université de Buenos Aires (UBA) et travaille comme créatrice indépendante.",
+    "paragraph2": "Sa démarche privilégie des vêtements artisanaux de qualité, confectionnés avec soin et portés par une vision de création personnelle."
+  },
+  "products": {
+    "eyebrow": "Pièces artisanales",
+    "title": "Créations",
+    "description": "Découvrez les pièces disponibles et choisissez la formule qui correspond le mieux à votre projet.",
+    "empty": "Aucune création n’est disponible pour le moment.",
+    "viewDetails": "Voir le modèle",
+    "viewDetailsAria": "Voir le modèle {{name}}"
+  },
+  "order": {
+    "eyebrow": "Le processus",
+    "title": "Comment commander",
+    "intro": "Choisissez la formule qui accompagne le mieux votre projet. Les délais commencent au premier virement ou paiement.",
+    "paymentPlan": "Échéancier",
+    "modalities": {
+      "standard": {
+        "title": "Taille standard avec ajustement",
+        "timing": "Environ 15 jours",
+        "description": "Choisissez la taille S, M ou L et transmettez vos mesures pour ajuster la coupe.",
+        "details": "Tour de poitrine · Tour de taille · Rayon de poitrine",
+        "payment": "50 % au début et 50 % à la livraison."
+      },
+      "madeToMeasure": {
+        "title": "Sur mesure",
+        "timing": "Environ 21 jours",
+        "description": "Comprend une prise de mesures en personne et un essayage. À distance, nous organisons un appel vidéo guidé pour les mesures et un autre pour suivre l’avancement.",
+        "details": "",
+        "payment": "50 % au début, 30 % au premier essayage (ou à l’appel vidéo de suivi à distance) et 20 % à la livraison."
+      },
+      "customDesign": {
+        "title": "Création personnalisée sur mesure",
+        "timing": "Environ 40 jours",
+        "description": "Nous commençons par un appel vidéo offert pour échanger sur les références et le moodboard. Un second appel permet de valider la création avant le début de la confection.",
+        "details": "Un acompte fixe de {{designFeeUsd}} USD, non remboursable, est demandé pour commencer la création.",
+        "payment": "Après validation du vêtement, son prix est fixé et l’échéancier du sur-mesure s’applique : 50 % au début, 30 % au premier essayage ou à l’appel vidéo de suivi à distance, puis 20 % à la livraison."
+      }
+    },
+    "payments": {
+      "eyebrow": "Paiements",
+      "title": "Des montants clairs à chaque étape",
+      "usd": "Les prix sont indiqués en USD.",
+      "exchangeRate": "En cas de paiement en ARS, le taux de vente officiel du jour de chaque paiement s’applique ; le montant en pesos n’est pas fixé à l’avance.",
+      "methods": "Vous pouvez payer en espèces dans le Grand Buenos Aires, par virement ou via Mercado Pago."
+    },
+    "shipping": {
+      "eyebrow": "Livraison",
+      "title": "Organisons la livraison",
+      "local": "La livraison dans le Grand Buenos Aires, CABA compris, coûte {{shippingUsd}} USD.",
+      "other": "En dehors du Grand Buenos Aires, nous organisons la livraison par WhatsApp."
+    },
+    "care": "Entretien des vêtements",
+    "terms": "Conditions générales"
+  },
+  "contact": {
+    "eyebrow": "Échangeons",
+    "title": "Parlez-moi de votre projet",
+    "intro": "Écrivez-moi sur WhatsApp pour parler de votre projet.",
+    "name": "Nom",
+    "namePlaceholder": "Votre nom",
+    "reason": "Demande / Formule",
+    "choose": "Choisissez une option",
+    "standard": "Taille standard avec ajustement",
+    "madeToMeasure": "Sur mesure",
+    "customDesign": "Création personnalisée sur mesure",
+    "general": "Demande générale",
+    "message": "Message",
+    "messagePlaceholder": "Décrivez brièvement votre projet.",
+    "submit": "Continuer sur WhatsApp",
+    "emailIntro": "Vous pouvez aussi m’écrire par e-mail"
+  }
+}

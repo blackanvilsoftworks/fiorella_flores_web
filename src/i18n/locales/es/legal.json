@@ -1,0 +1,47 @@
+{
+  "terms": {
+    "eyebrow": "Información del encargo",
+    "title": "Términos y Condiciones",
+    "sections": {
+      "timing": {
+        "title": "Plazos de confección",
+        "body": "Los plazos aproximados son 15 días para talle estándar con ajuste de calce, 21 días para confección a medida y 40 días para diseño único a medida. Se cuentan desde la primera transferencia o pago."
+      },
+      "deposit": {
+        "title": "Seña y vigencia",
+        "body": "La vigencia de cada seña se confirmará por separado para el encargo correspondiente. Esta página no establece un plazo general."
+      },
+      "payments": {
+        "title": "Pagos y tipo de cambio",
+        "exchangeRate": "Los precios se expresan en USD. Los pagos en ARS se calculan al dólar oficial venta del día en que se realiza cada cuota; el monto en pesos no queda congelado entre pagos.",
+        "designFee": "Para un diseño único a medida se abonan USD {{designFeeUsd}} al iniciar el diseño. Al aprobar la prenda se define el valor y se aplica el plan de pagos informado para la modalidad a medida."
+      },
+      "fitting": {
+        "title": "Pruebas y alcance del fitting",
+        "body": "La modalidad a medida incluye toma presencial de medidas y un fitting de calce. A distancia, incluye una Meet guiada para tomar medidas y una Meet de avance en lugar del primer fitting. La modalidad de talle estándar contempla un ajuste de calce a partir de las medidas solicitadas."
+      },
+      "cancellations": {
+        "title": "Confección a pedido y cancelaciones",
+        "body": "Al tratarse de prendas confeccionadas a pedido o a medida, una vez iniciado el trabajo no se realizan devoluciones de dinero. El pago inicial de USD {{designFeeUsd}} destinado al diseño tampoco es reembolsable."
+      }
+    }
+  },
+  "measurements": {
+    "eyebrow": "Prepará tus medidas",
+    "title": "Guía de medidas",
+    "intro": "Estamos preparando una guía visual para acompañarte en cada paso.",
+    "items": {
+      "bust": "Contorno de Busto",
+      "waist": "Contorno de Cintura",
+      "breastRadius": "Radio de Mama"
+    },
+    "imagePlaceholder": "Espacio reservado para imagen: {{measurement}}",
+    "instructionsPlaceholder": "Instrucciones e imagen de referencia próximamente."
+  },
+  "notFound": {
+    "eyebrow": "{{brandName}}",
+    "title": "Esta página no está disponible",
+    "description": "Puede que el enlace haya cambiado o que la página ya no exista.",
+    "backHome": "Volver al inicio"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "terms": {
+    "eyebrow": "Order information",
+    "title": "Terms and Conditions",
+    "sections": {
+      "timing": {
+        "title": "Making times",
+        "body": "Estimated lead times are 15 days for a standard size with fit adjustments, 21 days for a made-to-measure garment and 40 days for a bespoke made-to-measure design. The time starts from the first transfer or payment."
+      },
+      "deposit": {
+        "title": "Deposit and validity",
+        "body": "The validity period for each deposit will be confirmed separately for the relevant order. This page does not set a general validity period."
+      },
+      "payments": {
+        "title": "Payments and exchange rate",
+        "exchangeRate": "Prices are shown in USD. Payments in ARS use the official selling exchange rate on the date each instalment is paid; the amount in pesos is not fixed between payments.",
+        "designFee": "For a bespoke made-to-measure design, the initial design fee of USD {{designFeeUsd}} is paid when design work begins. Once the garment is approved, its price is set and the payment plan for made-to-measure orders applies."
+      },
+      "fitting": {
+        "title": "Fittings and their scope",
+        "body": "The made-to-measure option includes in-person measurements and a fitting to check the fit. For remote orders, it includes a guided video call to take measurements and a progress call instead of the first fitting. The standard-size option includes one fit adjustment based on the requested measurements."
+      },
+      "cancellations": {
+        "title": "Made-to-order garments and cancellations",
+        "body": "As garments are made to order or to individual measurements, payments cannot be refunded once work has begun. The initial design payment of USD {{designFeeUsd}} is also non-refundable."
+      }
+    }
+  },
+  "measurements": {
+    "eyebrow": "Prepare your measurements",
+    "title": "Measurement guide",
+    "intro": "We are preparing a visual guide to support you at every step.",
+    "items": {
+      "bust": "Bust circumference",
+      "waist": "Waist circumference",
+      "breastRadius": "Breast radius"
+    },
+    "imagePlaceholder": "Image placeholder: {{measurement}}",
+    "instructionsPlaceholder": "Instructions and a reference image are coming soon."
+  },
+  "notFound": {
+    "eyebrow": "{{brandName}}",
+    "title": "This page is unavailable",
+    "description": "The link may have changed, or the page may no longer exist.",
+    "backHome": "Back to home"
+  }
+}

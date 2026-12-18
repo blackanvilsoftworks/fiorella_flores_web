@@ -35,12 +35,14 @@
 }
 
 .site-header__language-space {
-    width: 3rem;
-    height: 2.5rem;
-    flex: 0 0 auto;
+    margin-left: auto;
 }
 
 .site-header__desktop-nav {
+    display: none;
+}
+
+.site-header__desktop-language {
     display: none;
 }
 
@@ -92,8 +94,11 @@
         font-size: 1.6rem;
     }
 
-    .site-header__language-space,
     .mobile-bottom-nav {
+        display: none;
+    }
+
+    .site-header__language-space {
         display: none;
     }
 
@@ -101,6 +106,7 @@
         display: flex;
         align-items: center;
         gap: clamp(1rem, 2.2vw, 2rem);
+        margin-left: auto;
 
         a {
             color: var(--color-text-secondary);
@@ -114,5 +120,10 @@
                 color: var(--color-accent-interactive);
             }
         }
+    }
+
+    .site-header__desktop-language {
+        display: block;
+        margin-left: clamp(1rem, 2vw, 1.75rem);
     }
 }

@@ -5,8 +5,7 @@ export const PRODUCTS: Product[] = [
     {
         id: 1,
         slug: 'angel',
-        name: 'Angel',
-        shortDescription: 'Corset de autor con detalles inspirados en el Rococó.',
+        translationKey: 'angel',
         mainImageUrl: `${BRAND.r2PublicUrl}/corset_angel/angel_1.jpg`,
         detailComponent: 'angel'
     }

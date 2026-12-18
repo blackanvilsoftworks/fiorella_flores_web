@@ -1,0 +1,75 @@
+{
+  "documentTitle": "{{brandName}} | Bespoke fashion design",
+  "navigation": {
+    "home": "Home",
+    "about": "About Fiorella",
+    "products": "Products",
+    "howToOrder": "How to order",
+    "contact": "Contact",
+    "terms": "Terms",
+    "designs": "Designs",
+    "mainLabel": "Main navigation",
+    "mobileLabel": "Mobile navigation",
+    "instagram": "Instagram"
+  },
+  "footer": {
+    "tagline": "Handcrafted fashion design by {{designerName}}."
+  },
+  "social": {
+    "contact": "Contact via {{name}}"
+  },
+  "care": {
+    "eyebrow": "Garment care",
+    "title": "How to care for your corset",
+    "intro": "Follow these tips to help preserve your corset's shape and craftsmanship.",
+    "close": "Close garment care",
+    "steps": [
+      "Hand wash in cold water with mild soap.",
+      "Do not wring the garment to remove excess water.",
+      "Dry flat in the shade.",
+      "Store flat or hanging, without bending the boning."
+    ]
+  },
+  "whatsapp": {
+    "ariaLabel": "Enquiries via WhatsApp",
+    "title": "How can we help?",
+    "closeQuestions": "Close frequently asked questions",
+    "open": "Open WhatsApp enquiries",
+    "close": "Close WhatsApp enquiries",
+    "ask": "Ask via WhatsApp",
+    "faqs": [
+      {
+        "question": "How long does making a garment take?",
+        "answer": "Estimated lead times are 15 days for a standard size, 21 days for a made-to-measure garment and 40 days for a bespoke design. The clock starts with the first payment.",
+        "message": "Hello, I would like to ask about making times."
+      },
+      {
+        "question": "How do payments work?",
+        "answer": "Prices are shown in USD. You can also pay in ARS using the official selling exchange rate on the date of each instalment, or in cash in Greater Buenos Aires.",
+        "message": "Hello, I would like to ask about payment options in USD and ARS."
+      },
+      {
+        "question": "How does delivery work?",
+        "answer": "Delivery within Greater Buenos Aires, including CABA, costs USD {{shippingUsd}}. We can arrange delivery to other areas via WhatsApp.",
+        "message": "Hello, I would like to arrange delivery and ask about the cost for my area."
+      },
+      {
+        "question": "What making options are available?",
+        "answer": "Choose a standard size with fit adjustments, made-to-measure construction, or a bespoke design with an initial design stage.",
+        "message": "Hello, I would like some guidance on choosing a making option."
+      }
+    ]
+  },
+  "labels": {
+    "close": "Close",
+    "copy": "Copy",
+    "copied": "Copied",
+    "backHome": "Back to home",
+    "copyEmail": "Copy email",
+    "copyError": "Could not copy. You can select and copy the email address manually."
+  },
+  "language": {
+    "select": "Select language",
+    "current": "Current language: {{language}}"
+  }
+}

@@ -1,9 +1,11 @@
 import { memo }         from 'react';
 import { capitalize }   from '../../../utils/helpers.js';
 import useSocialMedia   from '../../../hooks/useSocialMedia.js';
+import { useTranslation } from 'react-i18next';
 
 const SocialBtn = memo(({ globalInfo }) => {
     const { arrSocialMedia, onClickHandler } = useSocialMedia(globalInfo);
+    const { t } = useTranslation();
     return (
         <div className="row">
             {arrSocialMedia?.map(({ name, icon, color }) => {
@@ -16,7 +18,7 @@ const SocialBtn = memo(({ globalInfo }) => {
                             className={`btn btn-outline-${color} w-100`}
                             type="button"
                             onClick={onClickHandler}
-                            aria-label={`Contactar por ${displayName}`}
+                            aria-label={t('social.contact', { name: displayName })}
                         >
                             <i className={icon} aria-hidden="true"></i>
                             <span className="ms-2">{displayName}</span>

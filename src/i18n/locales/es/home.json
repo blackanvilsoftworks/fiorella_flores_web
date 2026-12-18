@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "eyebrow": "{{brandName}} · Diseño de autor",
+    "title": "Prendas hechas para contar tu historia.",
+    "description": "Indumentaria artesanal, pensada con atención al detalle y una mirada propia.",
+    "cta": "Explorar diseños"
+  },
+  "features": {
+    "title": "¿Por Qué Elegirnos?",
+    "items": [
+      {
+        "title": "Diseño de autor",
+        "description": "Piezas de indumentaria creadas con una identidad propia."
+      },
+      {
+        "title": "Detalles únicos",
+        "description": "Cada diseño reúne siluetas, texturas y detalles cuidadosamente seleccionados."
+      },
+      {
+        "title": "Hecho con intención",
+        "description": "Cada pieza expresa una mirada personal sobre la indumentaria."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Sobre Fiorella",
+    "title": "Diseño con una mirada propia",
+    "paragraph1": "Fiorella estudia Diseño de Indumentaria en la Universidad de Buenos Aires (UBA) y realiza trabajos freelance.",
+    "paragraph2": "Su práctica se enfoca en prendas artesanales de calidad, cuidadas en su confección y pensadas desde el diseño de autor."
+  },
+  "products": {
+    "eyebrow": "Piezas de autor",
+    "title": "Diseños",
+    "description": "Explorá las piezas disponibles y encontrá la modalidad que mejor se adapte a tu idea.",
+    "empty": "No hay diseños disponibles por el momento.",
+    "viewDetails": "Ver diseño",
+    "viewDetailsAria": "Ver diseño {{name}}"
+  },
+  "order": {
+    "eyebrow": "El proceso",
+    "title": "Cómo encargar",
+    "intro": "Elegí la modalidad que mejor acompaña tu idea. Los plazos se cuentan desde la primera transferencia o pago.",
+    "paymentPlan": "Plan de pagos",
+    "modalities": {
+      "standard": {
+        "title": "Talle estándar con ajuste de calce",
+        "timing": "Aproximadamente 15 días",
+        "description": "Elegís talle S, M o L y compartís tus medidas para ajustar el calce.",
+        "details": "Contorno de busto · Contorno de cintura · Radio de mama",
+        "payment": "50% al iniciar y 50% al entregar."
+      },
+      "madeToMeasure": {
+        "title": "A medida",
+        "timing": "Aproximadamente 21 días",
+        "description": "Incluye toma de medidas presencial y fitting de calce. A distancia, hacemos una Meet guiada para las medidas y otra Meet de avance.",
+        "details": "",
+        "payment": "50% al iniciar, 30% en el primer fitting (o Meet de avance a distancia) y 20% al entregar."
+      },
+      "customDesign": {
+        "title": "Diseño único a medida",
+        "timing": "Aproximadamente 40 días",
+        "description": "Comenzamos con una Meet gratuita para referencias y moodboard. Una segunda Meet permite aprobar el diseño antes de iniciar la prenda.",
+        "details": "Pago inicial fijo de USD {{designFeeUsd}} para iniciar el diseño; no reembolsable.",
+        "payment": "Al aprobar la prenda se define su valor y se aplica el plan de A medida: 50% al iniciar, 30% en el primer fitting o Meet de avance a distancia y 20% al entregar."
+      }
+    },
+    "payments": {
+      "eyebrow": "Pagos",
+      "title": "Montos claros, en cada etapa",
+      "usd": "Los precios se expresan en USD.",
+      "exchangeRate": "Si pagás en ARS, se toma el dólar oficial venta del día de cada pago; el monto en pesos no queda congelado.",
+      "methods": "Podés abonar en efectivo en GBA o por transferencia / Mercado Pago."
+    },
+    "shipping": {
+      "eyebrow": "Envíos",
+      "title": "Coordinamos la entrega",
+      "local": "El envío en GBA, incluido CABA, tiene un valor de USD {{shippingUsd}}.",
+      "other": "Fuera de GBA, coordinamos la opción de envío por WhatsApp."
+    },
+    "care": "Cuidados de las prendas",
+    "terms": "Términos y Condiciones"
+  },
+  "contact": {
+    "eyebrow": "Hablemos",
+    "title": "Contame tu idea",
+    "intro": "Escribime por WhatsApp y conversamos sobre tu proyecto.",
+    "name": "Nombre",
+    "namePlaceholder": "Tu nombre",
+    "reason": "Motivo / Modalidad",
+    "choose": "Elegí una opción",
+    "standard": "Talle estándar con ajuste de calce",
+    "madeToMeasure": "A medida",
+    "customDesign": "Diseño único a medida",
+    "general": "Consulta general",
+    "message": "Mensaje",
+    "messagePlaceholder": "Contame brevemente qué tenés en mente.",
+    "submit": "Continuar por WhatsApp",
+    "emailIntro": "También podés escribirme"
+  }
+}

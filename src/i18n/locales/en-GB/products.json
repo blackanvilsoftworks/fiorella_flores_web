@@ -1,0 +1,27 @@
+{
+  "catalog": {
+    "angel": {
+      "name": "Angel",
+      "shortDescription": "A handcrafted corset with details inspired by the Rococo period."
+    }
+  },
+  "angel": {
+    "title": "{{name}} corset",
+    "sections": {
+      "opening": "Corset introduction",
+      "construction": "Corset construction details",
+      "inspiration": "Design inspiration",
+      "gallery": "Corset details",
+      "closing": "Design by Fiorella Flores"
+    },
+    "description": {
+      "construction": "This white corset features boning and underwired cups. The centre front is decorated with chiffon pleats, while side lacing with loops and metal eyelets allows adjustment. Hip structures preserve the volume, and the hem is finished with lace trim and matching lacing details.",
+      "inspiration": "Inspired by the Rococo period, this design draws on historic references, including a structured silhouette that emphasised hip volume as a symbol of status and power. Lace and decorative bows add detail. Exposed lacing across the back, sides and hips gives the garment a contemporary, sensual feel. Its white colour suggests purity and delicacy."
+    },
+    "imageAlt": {
+      "view": "{{name}} — view {{number}}",
+      "detail": "{{name}} — detail {{number}}",
+      "final": "{{name}} — final view"
+    }
+  }
+}

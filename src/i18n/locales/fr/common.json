@@ -1,0 +1,75 @@
+{
+  "documentTitle": "{{brandName}} | Création de mode artisanale",
+  "navigation": {
+    "home": "Accueil",
+    "about": "À propos de Fiorella",
+    "products": "Produits",
+    "howToOrder": "Comment commander",
+    "contact": "Contact",
+    "terms": "Conditions",
+    "designs": "Créations",
+    "mainLabel": "Navigation principale",
+    "mobileLabel": "Navigation mobile",
+    "instagram": "Instagram"
+  },
+  "footer": {
+    "tagline": "Création de mode artisanale par {{designerName}}."
+  },
+  "social": {
+    "contact": "Contacter via {{name}}"
+  },
+  "care": {
+    "eyebrow": "Entretien",
+    "title": "Comment prendre soin de votre corset",
+    "intro": "Suivez ces conseils pour préserver la forme et le travail artisanal de votre corset.",
+    "close": "Fermer les conseils d’entretien",
+    "steps": [
+      "Laver à la main à l’eau froide avec un savon doux.",
+      "Ne pas tordre le vêtement pour retirer l’excédent d’eau.",
+      "Faire sécher à plat et à l’ombre.",
+      "Ranger à plat ou sur un cintre, sans déformer les baleines."
+    ]
+  },
+  "whatsapp": {
+    "ariaLabel": "Questions par WhatsApp",
+    "title": "Comment pouvons-nous vous aider ?",
+    "closeQuestions": "Fermer les questions fréquentes",
+    "open": "Ouvrir les questions par WhatsApp",
+    "close": "Fermer les questions par WhatsApp",
+    "ask": "Poser une question par WhatsApp",
+    "faqs": [
+      {
+        "question": "Combien de temps faut-il pour confectionner un vêtement ?",
+        "answer": "Les délais indicatifs sont de 15 jours pour une taille standard, 21 jours pour un vêtement sur mesure et 40 jours pour une création personnalisée. Ils commencent au premier paiement.",
+        "message": "Bonjour, je souhaiterais connaître les délais de confection."
+      },
+      {
+        "question": "Comment s’effectuent les paiements ?",
+        "answer": "Les prix sont indiqués en USD. Vous pouvez également payer en ARS au taux de vente officiel du jour de chaque échéance, ou en espèces dans le Grand Buenos Aires.",
+        "message": "Bonjour, je souhaiterais connaître les moyens de paiement en USD et ARS."
+      },
+      {
+        "question": "Comment se passe la livraison ?",
+        "answer": "La livraison dans le Grand Buenos Aires, CABA compris, coûte {{shippingUsd}} USD. Pour les autres zones, nous organisons la livraison par WhatsApp.",
+        "message": "Bonjour, je souhaiterais organiser une livraison et connaître son coût pour ma zone."
+      },
+      {
+        "question": "Quelles sont les options de confection ?",
+        "answer": "Vous pouvez choisir une taille standard avec ajustement, une confection sur mesure ou une création personnalisée avec une étape de conception préalable.",
+        "message": "Bonjour, pourriez-vous m’aider à choisir une option de confection ?"
+      }
+    ]
+  },
+  "labels": {
+    "close": "Fermer",
+    "copy": "Copier",
+    "copied": "Copié",
+    "backHome": "Retour à l’accueil",
+    "copyEmail": "Copier l’adresse e-mail",
+    "copyError": "La copie a échoué. Vous pouvez sélectionner et copier l’adresse e-mail manuellement."
+  },
+  "language": {
+    "select": "Choisir la langue",
+    "current": "Langue actuelle : {{language}}"
+  }
+}

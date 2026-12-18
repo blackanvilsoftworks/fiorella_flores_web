@@ -1,0 +1,27 @@
+{
+  "catalog": {
+    "angel": {
+      "name": "Angel",
+      "shortDescription": "Un corset artisanal aux détails inspirés de l’époque rococo."
+    }
+  },
+  "angel": {
+    "title": "Corset {{name}}",
+    "sections": {
+      "opening": "Présentation du corset",
+      "construction": "Détails de confection du corset",
+      "inspiration": "Inspiration de la création",
+      "gallery": "Détails du corset",
+      "closing": "Création de Fiorella Flores"
+    },
+    "description": {
+      "construction": "Ce corset blanc est doté d’une structure à baleines et de bonnets à armatures. Le devant est orné de plis décoratifs en mousseline, tandis qu’un laçage latéral avec passants et œillets métalliques permet l’ajustement. Une structure au niveau des hanches préserve le volume ; le bas est fini avec une dentelle et des détails de laçage assortis.",
+      "inspiration": "Inspirée de l’époque rococo, cette création reprend des références historiques, notamment une silhouette structurée qui soulignait le volume des hanches comme symbole de statut et de pouvoir. Des dentelles et des nœuds décoratifs complètent l’ensemble. Les laçages apparents dans le dos, sur les côtés et aux hanches donnent au vêtement une allure contemporaine et sensuelle. Le blanc évoque la pureté et la délicatesse."
+    },
+    "imageAlt": {
+      "view": "{{name}} — vue {{number}}",
+      "detail": "{{name}} — détail {{number}}",
+      "final": "{{name}} — vue finale"
+    }
+  }
+}

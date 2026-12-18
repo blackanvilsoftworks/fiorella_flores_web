@@ -1,7 +1,7 @@
 import type { ComponentType } from 'react';
 import { useParams } from 'react-router-dom';
-import Error404 from '../../errors/Error404.jsx';
-import Angel from '../../../components/home/products/product/Angel.jsx';
+import Error404 from '../../errors/Error404';
+import Angel from '../../../components/products/angel/Angel';
 import { PRODUCTS } from '../../../constants/products';
 import type { ProductDetailKey, ProductDetailProps } from '../../../types/product';
 import './ProductDetails.scss';

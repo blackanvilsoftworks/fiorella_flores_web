@@ -1,0 +1,47 @@
+{
+  "terms": {
+    "eyebrow": "Informations sur la commande",
+    "title": "Conditions générales",
+    "sections": {
+      "timing": {
+        "title": "Délais de confection",
+        "body": "Les délais indicatifs sont de 15 jours pour une taille standard avec ajustement, 21 jours pour un vêtement sur mesure et 40 jours pour une création personnalisée sur mesure. Le délai commence au premier virement ou paiement."
+      },
+      "deposit": {
+        "title": "Acompte et validité",
+        "body": "La durée de validité de chaque acompte sera confirmée séparément pour la commande concernée. Cette page ne fixe pas de durée générale."
+      },
+      "payments": {
+        "title": "Paiements et taux de change",
+        "exchangeRate": "Les prix sont indiqués en USD. Les paiements en ARS sont calculés au taux de vente officiel du jour de chaque échéance ; le montant en pesos n’est pas fixé entre les paiements.",
+        "designFee": "Pour une création personnalisée sur mesure, l’acompte de conception de {{designFeeUsd}} USD est versé au début du travail de création. Après validation du vêtement, son prix est fixé et l’échéancier du sur-mesure s’applique."
+      },
+      "fitting": {
+        "title": "Essayages et ajustements",
+        "body": "La formule sur mesure comprend la prise de mesures en personne et un essayage pour vérifier la coupe. À distance, elle comprend un appel vidéo guidé pour prendre les mesures et un appel de suivi à la place du premier essayage. La formule en taille standard comprend un ajustement de coupe à partir des mesures demandées."
+      },
+      "cancellations": {
+        "title": "Confection à la commande et annulations",
+        "body": "Les vêtements étant confectionnés à la commande ou sur mesure, aucun remboursement n’est effectué une fois le travail commencé. L’acompte initial de {{designFeeUsd}} USD pour la création n’est pas remboursable non plus."
+      }
+    }
+  },
+  "measurements": {
+    "eyebrow": "Préparez vos mesures",
+    "title": "Guide des mesures",
+    "intro": "Nous préparons un guide visuel pour vous accompagner à chaque étape.",
+    "items": {
+      "bust": "Tour de poitrine",
+      "waist": "Tour de taille",
+      "breastRadius": "Rayon de poitrine"
+    },
+    "imagePlaceholder": "Emplacement réservé à l’image : {{measurement}}",
+    "instructionsPlaceholder": "Les instructions et l’image de référence seront bientôt disponibles."
+  },
+  "notFound": {
+    "eyebrow": "{{brandName}}",
+    "title": "Cette page n’est pas disponible",
+    "description": "Le lien a peut-être changé ou la page n’existe plus.",
+    "backHome": "Retour à l’accueil"
+  }
+}

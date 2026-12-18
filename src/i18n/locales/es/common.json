@@ -1,0 +1,75 @@
+{
+  "documentTitle": "{{brandName}} | Diseño de indumentaria de autor",
+  "navigation": {
+    "home": "Inicio",
+    "about": "Sobre Fiorella",
+    "products": "Productos",
+    "howToOrder": "Cómo encargar",
+    "contact": "Contacto",
+    "terms": "Términos",
+    "designs": "Diseños",
+    "mainLabel": "Navegación principal",
+    "mobileLabel": "Navegación móvil",
+    "instagram": "Instagram"
+  },
+  "footer": {
+    "tagline": "Diseño de indumentaria de autor por {{designerName}}."
+  },
+  "social": {
+    "contact": "Contactar por {{name}}"
+  },
+  "care": {
+    "eyebrow": "Cuidados",
+    "title": "Cómo cuidar tu corset",
+    "intro": "Seguí estas recomendaciones para conservar la forma y el trabajo de tu corset.",
+    "close": "Cerrar cuidados de prendas",
+    "steps": [
+      "Lavar a mano con agua fría y jabón neutro.",
+      "No retorcer la prenda para quitar el exceso de agua.",
+      "Secar en posición horizontal y a la sombra.",
+      "Guardar plano o colgado, sin deformar las ballenas."
+    ]
+  },
+  "whatsapp": {
+    "ariaLabel": "Consultas por WhatsApp",
+    "title": "¿En qué podemos ayudarte?",
+    "closeQuestions": "Cerrar preguntas frecuentes",
+    "open": "Abrir consultas por WhatsApp",
+    "close": "Cerrar consultas por WhatsApp",
+    "ask": "Consultar por WhatsApp",
+    "faqs": [
+      {
+        "question": "¿Cuánto demora la confección?",
+        "answer": "Los plazos aproximados son 15 días para talle estándar, 21 para una prenda a medida y 40 para un diseño único a medida. Corren desde el primer pago.",
+        "message": "Hola, quisiera consultar por los plazos de confección."
+      },
+      {
+        "question": "¿Cómo se realizan los pagos?",
+        "answer": "Los precios se expresan en USD. También podés pagar en ARS al dólar oficial venta del día de cada cuota, o en efectivo en GBA.",
+        "message": "Hola, quisiera consultar por las modalidades de pago en USD y ARS."
+      },
+      {
+        "question": "¿Cómo funcionan los envíos?",
+        "answer": "El envío dentro de GBA, incluido CABA, cuesta USD {{shippingUsd}}. Para otras zonas coordinamos por WhatsApp.",
+        "message": "Hola, quisiera coordinar un envío y consultar el costo para mi zona."
+      },
+      {
+        "question": "¿Qué modalidades de confección hay?",
+        "answer": "Podés elegir talle estándar con ajuste de calce, confección a medida o un diseño único a medida con una etapa previa de diseño.",
+        "message": "Hola, quisiera que me orienten para elegir una modalidad de confección."
+      }
+    ]
+  },
+  "labels": {
+    "close": "Cerrar",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "backHome": "Volver al inicio",
+    "copyEmail": "Copiar correo",
+    "copyError": "No se pudo copiar. Podés seleccionar y copiar el correo manualmente."
+  },
+  "language": {
+    "select": "Seleccionar idioma",
+    "current": "Idioma actual: {{language}}"
+  }
+}

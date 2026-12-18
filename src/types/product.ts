@@ -7,8 +7,7 @@ export interface ProductDetailProps {
 export interface Product {
     id: number;
     slug: string;
-    name: string;
-    shortDescription: string;
+    translationKey: ProductDetailKey;
     mainImageUrl: string;
     detailComponent: ProductDetailKey;
 }

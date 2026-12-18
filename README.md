@@ -8,8 +8,9 @@
 - TypeScript en migración progresiva; el código nuevo se escribe con tipado estricto.
 - Vite para desarrollo y build.
 - Sass/SCSS para estilos.
-- Bootstrap, Bootstrap Icons, Cormorant Garamond y Manrope instalados localmente desde npm; no se cargan desde CDN.
+- Bootstrap, Bootstrap Icons, Cormorant Garamond y Manrope instalados localmente; no se cargan desde CDN.
 - Yarn como gestor de paquetes.
+- i18next y react-i18next para la interfaz en español, inglés británico, francés y ruso.
 
 ## Estructura
 
@@ -23,14 +24,18 @@ src/
 │   │   ├── about_us/
 │   │   ├── features/
 │   │   ├── hero/
-│   │   └── products/           # Tarjetas del catálogo
-│   │       └── product/        # Detalle heredado Angel.jsx
+│   │   └── products/           # Sección y tarjetas del catálogo
+│   ├── products/
+│   │   └── angel/              # Detalle de Angel en TypeScript y SCSS
 │   └── layout/                 # Layout, navegación y footer
 │       ├── footer/
 │       └── menu/
 ├── constants/                  # Marca y catálogo
 ├── contexts/                   # Contexto de datos compartidos
 ├── hooks/                      # Hooks compartidos
+├── i18n/
+│   ├── index.ts                # Inicialización, detección y persistencia de idioma
+│   └── locales/                # common, home, legal y products en cuatro idiomas
 ├── pages/
 │   ├── errors/                 # Página 404
 │   ├── home/                   # Home y detalle de producto
@@ -42,13 +47,21 @@ src/
 └── utils/                      # Utilidades
 ```
 
+## Internacionalización
+
+- Idiomas disponibles: `es` (fallback), `en-GB`, `fr` y `ru`.
+- Los recursos `common`, `home`, `legal` y `products` viven en `src/i18n/locales/<idioma>/`.
+- El selector persiste el idioma en `localStorage`; el idioma del documento y su título se actualizan al cambiarlo.
+- Los mensajes prellenados de WhatsApp se generan en español cuando el idioma activo es `es` y en inglés británico (`en-GB`) para los demás idiomas.
+- Los productos guardan una clave de traducción en `src/constants/products.ts`; el nombre, la descripción de tarjeta y el contenido del detalle se traducen desde `products.json`.
+
 ### Agregar un producto
 
 El catálogo está centralizado en `src/constants/products.ts`; el componente visual de cada producto debe mantener su estética y SCSS propios, sin depender de una grilla rígida compartida.
 
-1. Crear el componente del producto en `src/components/products/<slug>/` (por ejemplo, `<Nombre>.tsx`) y su hoja modular `<Nombre>.scss`. Esta es la ubicación para nuevos productos; `Angel.jsx` todavía permanece en `src/components/home/products/product/` durante la migración.
+1. Crear el componente del producto en `src/components/products/<slug>/` (por ejemplo, `<Nombre>.tsx`) y su hoja modular `<Nombre>.scss`. `Angel` ya está migrado a `src/components/products/angel/Angel.tsx`.
 2. Agregar la clave del detalle a `ProductDetailKey` en `src/types/product.ts` y registrar el componente en el mapa `productPages` de `src/pages/home/product_details/ProductDetails.tsx`.
-3. Añadir una entrada a `PRODUCTS` en `src/constants/products.ts`, con un `slug` único, nombre, descripción, URL de imagen y clave `detailComponent`. Construir las URL de R2 usando `BRAND.r2PublicUrl` desde `src/constants/brand.ts`.
+3. Añadir una entrada a `PRODUCTS` en `src/constants/products.ts`, con un `slug` único, `translationKey`, URL de imagen y clave `detailComponent`. Añadir el nombre, la descripción de tarjeta y los textos del detalle a `products.json` en los cuatro idiomas. Construir las URL de R2 usando `BRAND.r2PublicUrl` desde `src/constants/brand.ts`.
 4. Usar variables de tema locales/CSS custom properties para que la paleta del producto no se filtre a otras páginas.
 
 La ruta `/producto/:slug` resuelve el detalle a partir del `slug` y muestra la página 404 si no está registrado.

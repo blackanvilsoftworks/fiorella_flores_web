@@ -1,0 +1,27 @@
+{
+  "catalog": {
+    "angel": {
+      "name": "Angel",
+      "shortDescription": "Corset de autor con detalles inspirados en el Rococó."
+    }
+  },
+  "angel": {
+    "title": "Corset {{name}}",
+    "sections": {
+      "opening": "Presentación del corset",
+      "construction": "Detalles de confección del corset",
+      "inspiration": "Inspiración del diseño",
+      "gallery": "Detalles del corset",
+      "closing": "Diseño de Fiorella Flores"
+    },
+    "description": {
+      "construction": "Este corset blanco cuenta con estructura de varillas y copas con aro. El centro delantero presenta pliegues decorativos de gasa y un sistema de ajuste lateral con pasadores y ojales metálicos. En las caderas, una estructura conserva el volumen; el ruedo está rematado con puntilla y detalles de acordonado a juego.",
+      "inspiration": "Inspirado en el Rococó, este diseño toma como referencia recursos históricos como la silueta estructurada, que enfatizaba el volumen de las caderas como símbolo de estatus y poder. Incorpora encajes y lazos decorativos. Los acordonados expuestos en la espalda, los laterales y las caderas aportan una estética contemporánea y sensual. El blanco evoca pureza y delicadeza."
+    },
+    "imageAlt": {
+      "view": "{{name}} — vista {{number}}",
+      "detail": "{{name}} — detalle {{number}}",
+      "final": "{{name}} — imagen final"
+    }
+  }
+}
