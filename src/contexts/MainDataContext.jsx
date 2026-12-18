@@ -11,12 +11,14 @@ const MainDataProvider = ({ children }) => {
         web         : 'http://localhost:5173/'
     };
     
+    const IMAGES_BUCKET_PATH = 'https://pub-dc0c59634b5c4e7b898bc97b70ad2a79.r2.dev';
     const _IMAGES_PATH = '/assets/images/';
-    const PLACEHOLDER_IMG = `${_IMAGES_PATH}placeholder.png`;
-    const LOGO = `${_IMAGES_PATH}logo.jpg`;
+    const PLACEHOLDER_IMG = '/assets/images/placeholder.png';
+    const LOGO = '/assets/images/logo.jpg';
 
     const value = {
         globalInfo,
+        IMAGES_BUCKET_PATH,
         PLACEHOLDER_IMG,
         LOGO
     };

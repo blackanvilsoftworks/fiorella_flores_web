@@ -2,7 +2,6 @@ import { StrictMode }       from 'react';
 import { createRoot }       from 'react-dom/client';
 import { RouterProvider }   from 'react-router-dom';
 import { MainDataProvider } from './contexts/MainDataContext.jsx';
-// import { CartProvider }     from './contexts/CartContext.jsx';
 
 import router from './router/Router.jsx';
 import './index.scss';

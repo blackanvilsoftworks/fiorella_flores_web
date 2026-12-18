@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import useMainData from '../../../hooks/useMainData';
 import { capitalize } from '../../../utils/helpers';
 import './ProductCard.scss';
-// import { formatCurrency } from '../../utils/helpers';
 
 const ProductCard = ({ product, idx }) => {
     const { product_id, product_name, product_short_desc, main_image_url } = product;

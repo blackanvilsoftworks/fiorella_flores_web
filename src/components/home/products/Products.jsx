@@ -2,17 +2,20 @@ import { useState, useEffect } from 'react';
 import { createTitle } from '../../../utils/createTitle.jsx';
 import ProductCard from './ProductCard.jsx';
 
-import useGetProducts from "../../../hooks/useGetProducts.js";
-
 import './Products.scss';
-import Loader from '../../loader/Loader.jsx';
-import ErrorViewer from '../../error/ErrorViewer.jsx';
+import useMainData from '../../../hooks/useMainData.js';
 
 const Products = () => {
-    const { products, error, loading } = useGetProducts();
+    const { IMAGES_BUCKET_PATH } = useMainData;
 
-    if (loading)    return <Loader />;
-    if (error)      return <ErrorViewer errorMessage={error} />;
+    const products = [
+        { 
+            product_id: 1,
+            product_name: 'angel',
+            product_short_desc: 'Acá va una descripción corta',
+            main_image_url: `${IMAGES_BUCKET_PATH}/corset_angel/angel_1.jpg`
+        }
+    ];
 
     return (
         <div id="products_container" className="products_container container py-3 py-sm-4 py-md-5 rounded-3">

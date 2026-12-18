@@ -8,10 +8,6 @@ import ProductDetails   from '../pages/home/product_details/ProductDetails.jsx';
 
 import Error404         from '../pages/errors/Error404.jsx';
 
-// import Cart             from "../pages/home/cart/CartPage.jsx";
-
-// import MyOrdersPage     from "../pages/home/orders/MyOrders.jsx";
-
 const router = createBrowserRouter([
     {
         path: "/",
@@ -25,15 +21,7 @@ const router = createBrowserRouter([
             {
                 path: "detalle_producto/:product_name/:product_id",
                 element: <ProductDetails />
-            },
-            // {
-            //     path: "carrito",
-            //     element: <Cart />
-            // },
-            // {
-            //     path: "mis_pedidos",
-            //     element: <MyOrdersPage />
-            // }
+            }
         ]
     }
 ]);

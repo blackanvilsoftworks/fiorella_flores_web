@@ -1,4 +1,4 @@
-import { formatCurrency } from '../../../../utils/helpers';
+import { formatCurrency } from '../../../../../utils/helpers';
 
 const PriceAndStock = ({ /*selectedColor*/ productPrice }) => {
     // const stock = selectedColor && selectedColor.stock;
