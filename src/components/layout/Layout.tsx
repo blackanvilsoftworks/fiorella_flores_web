@@ -1,6 +1,6 @@
 import { Outlet } from 'react-router-dom';
 import Menu from './menu/Menu';
-import Footer from './footer/Footer.jsx';
+import Footer from './footer/Footer';
 import WhatsAppWidget from '../common/WhatsAppWidget/WhatsAppWidget';
 
 import './Layout.scss';

@@ -1,14 +1,10 @@
-import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link } from 'react-router-dom';
 import { BRAND } from '../../constants/brand';
-import GarmentCareModal from '../common/GarmentCareModal/GarmentCareModal';
 import './HowToOrder.scss';
 
 const modalityKeys = ['standard', 'madeToMeasure', 'customDesign'] as const;
 
 const HowToOrder = () => {
-    const [isCareModalOpen, setIsCareModalOpen] = useState(false);
     const { t } = useTranslation('home');
 
     return (
@@ -66,19 +62,7 @@ const HowToOrder = () => {
                         </ul>
                     </article>
                 </div>
-
-                <footer className="how-to-order__footer">
-                    <button className="text-button" type="button" onClick={() => setIsCareModalOpen(true)}>
-                        {t('order.care')}
-                        <i className="bi bi-arrow-up-right" aria-hidden="true" />
-                    </button>
-                    <Link className="text-button" to="/terminos">
-                        {t('order.terms')}
-                        <i className="bi bi-arrow-up-right" aria-hidden="true" />
-                    </Link>
-                </footer>
             </div>
-            <GarmentCareModal isOpen={isCareModalOpen} onClose={() => setIsCareModalOpen(false)} />
         </section>
     );
 };

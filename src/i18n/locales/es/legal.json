@@ -26,6 +26,28 @@
       }
     }
   },
+  "privacy": {
+    "eyebrow": "Información legal",
+    "title": "Política de Privacidad",
+    "sections": {
+      "site": {
+        "title": "Un sitio informativo",
+        "body": "Este es un sitio estático e informativo. No tenemos bases de datos de usuarios ni recopilamos datos personales en servidores propios."
+      },
+      "browser": {
+        "title": "Almacenamiento en tu navegador",
+        "body": "Usamos únicamente localStorage para recordar el idioma que seleccionaste. No usamos cookies de rastreo ni publicidad."
+      },
+      "contact": {
+        "title": "Mensajes y consultas",
+        "body": "Los datos que compartas voluntariamente por WhatsApp o correo electrónico se usan solo para responder consultas, preparar cotizaciones y coordinar pedidos."
+      },
+      "hosting": {
+        "title": "Alojamiento del sitio",
+        "body": "Las imágenes del catálogo se alojan en Cloudflare R2 y el sitio se despliega en Vercel."
+      }
+    }
+  },
   "measurements": {
     "eyebrow": "Prepará tus medidas",
     "title": "Guía de medidas",

@@ -76,9 +76,7 @@
       "title": "We will arrange delivery",
       "local": "Delivery within Greater Buenos Aires, including CABA, costs USD {{shippingUsd}}.",
       "other": "For areas outside Greater Buenos Aires, we can arrange delivery via WhatsApp."
-    },
-    "care": "Garment care",
-    "terms": "Terms and Conditions"
+    }
   },
   "contact": {
     "eyebrow": "Get in touch",

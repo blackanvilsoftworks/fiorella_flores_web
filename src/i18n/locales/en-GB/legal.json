@@ -26,6 +26,28 @@
       }
     }
   },
+  "privacy": {
+    "eyebrow": "Legal information",
+    "title": "Privacy Policy",
+    "sections": {
+      "site": {
+        "title": "An informational website",
+        "body": "This is a static informational website. We do not have user databases or collect personal data on our own servers."
+      },
+      "browser": {
+        "title": "Storage in your browser",
+        "body": "We use localStorage only to remember the language you selected. We do not use tracking or advertising cookies."
+      },
+      "contact": {
+        "title": "Messages and enquiries",
+        "body": "Information you voluntarily send via WhatsApp or email is used only to answer enquiries, prepare quotes and coordinate orders."
+      },
+      "hosting": {
+        "title": "Website hosting",
+        "body": "Catalogue images are hosted on Cloudflare R2, and the website is deployed on Vercel."
+      }
+    }
+  },
   "measurements": {
     "eyebrow": "Prepare your measurements",
     "title": "Measurement guide",

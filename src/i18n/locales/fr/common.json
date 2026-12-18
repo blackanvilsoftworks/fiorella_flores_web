@@ -13,7 +13,13 @@
     "instagram": "Instagram"
   },
   "footer": {
-    "tagline": "Création de mode artisanale par {{designerName}}."
+    "tagline": "Création de mode artisanale par {{designerName}}.",
+    "legalTitle": "Informations juridiques",
+    "garmentCare": "Conseils d’entretien des vêtements",
+    "terms": "Conditions générales",
+    "privacy": "Politique de confidentialité",
+    "copyright": "© {{year}} {{brandName}}. Tous droits réservés.",
+    "credit": "Développé par Black Anvil Softworks"
   },
   "social": {
     "contact": "Contacter via {{name}}"

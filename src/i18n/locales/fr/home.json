@@ -76,9 +76,7 @@
       "title": "Organisons la livraison",
       "local": "La livraison dans le Grand Buenos Aires, CABA compris, coûte {{shippingUsd}} USD.",
       "other": "En dehors du Grand Buenos Aires, nous organisons la livraison par WhatsApp."
-    },
-    "care": "Entretien des vêtements",
-    "terms": "Conditions générales"
+    }
   },
   "contact": {
     "eyebrow": "Échangeons",

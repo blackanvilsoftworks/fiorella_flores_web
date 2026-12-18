@@ -76,9 +76,7 @@
       "title": "Coordinamos la entrega",
       "local": "El envío en GBA, incluido CABA, tiene un valor de USD {{shippingUsd}}.",
       "other": "Fuera de GBA, coordinamos la opción de envío por WhatsApp."
-    },
-    "care": "Cuidados de las prendas",
-    "terms": "Términos y Condiciones"
+    }
   },
   "contact": {
     "eyebrow": "Hablemos",

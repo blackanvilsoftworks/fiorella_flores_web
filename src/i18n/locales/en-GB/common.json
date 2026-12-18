@@ -13,7 +13,13 @@
     "instagram": "Instagram"
   },
   "footer": {
-    "tagline": "Handcrafted fashion design by {{designerName}}."
+    "tagline": "Handcrafted fashion design by {{designerName}}.",
+    "legalTitle": "Legal information",
+    "garmentCare": "Garment care",
+    "terms": "Terms and Conditions",
+    "privacy": "Privacy Policy",
+    "copyright": "© {{year}} {{brandName}}. All rights reserved.",
+    "credit": "Developed by Black Anvil Softworks"
   },
   "social": {
     "contact": "Contact via {{name}}"

@@ -13,7 +13,13 @@
     "instagram": "Instagram"
   },
   "footer": {
-    "tagline": "Diseño de indumentaria de autor por {{designerName}}."
+    "tagline": "Diseño de indumentaria de autor por {{designerName}}.",
+    "legalTitle": "Información legal",
+    "garmentCare": "Cuidados de las prendas",
+    "terms": "Términos y Condiciones",
+    "privacy": "Política de Privacidad",
+    "copyright": "© {{year}} {{brandName}}. Todos los derechos reservados.",
+    "credit": "Desarrollado por Black Anvil Softworks"
   },
   "social": {
     "contact": "Contactar por {{name}}"

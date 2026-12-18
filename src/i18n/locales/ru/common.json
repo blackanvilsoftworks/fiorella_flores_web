@@ -13,7 +13,13 @@
     "instagram": "Instagram"
   },
   "footer": {
-    "tagline": "Авторская одежда ручной работы от {{designerName}}."
+    "tagline": "Авторская одежда ручной работы от {{designerName}}.",
+    "legalTitle": "Юридическая информация",
+    "garmentCare": "Уход за одеждой",
+    "terms": "Условия заказа",
+    "privacy": "Политика конфиденциальности",
+    "copyright": "© {{year}} {{brandName}}. Все права защищены.",
+    "credit": "Разработано Black Anvil Softworks"
   },
   "social": {
     "contact": "Связаться через {{name}}"

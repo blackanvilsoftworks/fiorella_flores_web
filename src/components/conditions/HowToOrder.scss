@@ -137,27 +137,6 @@
     }
 }
 
-.how-to-order__footer {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1rem;
-    margin-top: 1.5rem;
-}
-
-.text-button {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    color: var(--color-accent-interactive);
-    font-size: 0.9rem;
-    font-weight: 700;
-    text-decoration: none;
-}
-
 @media (min-width: 700px) {
     .how-to-order {
         padding: 5rem 1.5rem;
@@ -169,12 +148,6 @@
 
     .how-to-order__practical {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .how-to-order__footer {
-        flex-direction: row;
-        justify-content: center;
-        gap: 2rem;
     }
 }
 

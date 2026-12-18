@@ -26,6 +26,28 @@
       }
     }
   },
+  "privacy": {
+    "eyebrow": "Informations juridiques",
+    "title": "Politique de confidentialité",
+    "sections": {
+      "site": {
+        "title": "Un site à titre informatif",
+        "body": "Ce site est un site statique à titre informatif. Nous ne possédons pas de base de données d’utilisateurs et ne collectons pas de données personnelles sur nos propres serveurs."
+      },
+      "browser": {
+        "title": "Stockage dans votre navigateur",
+        "body": "Nous utilisons uniquement localStorage pour mémoriser la langue que vous avez choisie. Nous n’utilisons pas de cookies de suivi ni de publicité."
+      },
+      "contact": {
+        "title": "Messages et demandes",
+        "body": "Les informations que vous envoyez volontairement par WhatsApp ou par e-mail servent uniquement à répondre à vos demandes, préparer des devis et coordonner les commandes."
+      },
+      "hosting": {
+        "title": "Hébergement du site",
+        "body": "Les images du catalogue sont hébergées sur Cloudflare R2 et le site est déployé sur Vercel."
+      }
+    }
+  },
   "measurements": {
     "eyebrow": "Préparez vos mesures",
     "title": "Guide des mesures",
